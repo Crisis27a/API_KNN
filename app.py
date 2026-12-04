@@ -99,11 +99,13 @@ if enviar:
 
     try:
 
+        API_URL = "https://api-knn.onrender.com/predecir"
+
         respuesta = requests.post(
-            "http://127.0.0.1:8000/predecir",
+            API_URL,
             json=datos,
-            timeout=10
-        )
+            timeout=60
+)
 
         respuesta.raise_for_status()
 
